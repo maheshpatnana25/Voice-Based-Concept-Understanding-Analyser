@@ -1,0 +1,40 @@
+# ==========================================================
+# Voice-Based Concept Understanding Analyser (VBCUA)
+# Python dependency list
+# ==========================================================
+
+# --- Web App Framework ---
+streamlit==1.37.1
+
+# --- Speech-to-Text (Transcription) ---
+openai-whisper==20231117
+torch==2.3.1
+torchaudio==2.3.1
+
+# --- Semantic Similarity / NLP ---
+sentence-transformers==3.0.1
+transformers==4.42.4
+nltk==3.8.1
+
+# --- Audio Feature Extraction ---
+librosa==0.10.2
+soundfile==0.12.1
+numpy==1.26.4
+scipy==1.13.1
+
+# --- Data Visualization ---
+matplotlib==3.9.1
+
+# --- PDF Report Generation ---
+fpdf2==2.7.9
+
+# --- Sentiment / Additional NLP Analysis ---
+textblob==0.18.0
+
+# --- Utilities ---
+pandas==2.2.2
+python-dotenv==1.0.1
+tqdm==4.66.4
+
+# --- Testing ---
+pytest==8.2.2
